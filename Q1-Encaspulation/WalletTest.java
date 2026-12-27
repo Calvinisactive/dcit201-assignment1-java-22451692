@@ -12,6 +12,13 @@ public static void main(String[] args) {
     System.out.println(wallet1);
     System.out.println(wallet2);
 
+System.out.println("\nVALID DEPOSIT");
+    System.out.println(wallet1.deposit(2000));
+
+    System.out.println("\nINVALID DEPOSIT");
+    System.out.println(wallet1.deposit(0));
+
+
 
 }
 }
