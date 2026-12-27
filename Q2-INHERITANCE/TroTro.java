@@ -12,4 +12,8 @@ public double calculateFare(double km) {
     return baseFare + 0.80 * km;
 }
 
+@Override
+public String getDetails() {
+    return super.getDetails() + " | Route: " + route;
+}
 }
