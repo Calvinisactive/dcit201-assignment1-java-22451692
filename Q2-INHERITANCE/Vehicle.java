@@ -20,4 +20,15 @@ public final String getRegistrationNumber() {
 public final int getCapacity() {
     return capacity;
 }
+
+public double calculateFare(double km) {
+    return baseFare + RATE_PER_KM * km;
 }
+
+public String getDetails() {
+    return "Registration: " + registrationNumber +
+           " | Capacity: " + capacity;
+}
+}
+
+
