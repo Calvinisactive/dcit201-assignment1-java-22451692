@@ -45,5 +45,16 @@ public static void main(String[] args) {
 
     System.out.println("Exceed daily limit:");
     System.out.println(limitWallet.withdraw(2500, "1111"));
+
+    System.out.println("\nINVALID PHONE NUMBER TEST");
+
+    try {
+        MomoWallet invalid =
+                new MomoWallet("Test", "12345", "1234");
+       System.out.println(invalid);
+    } catch (IllegalArgumentException e) {
+        System.out.println("Invalid phone number caught: "
+                + e.getMessage());
+    }
 }
 }
