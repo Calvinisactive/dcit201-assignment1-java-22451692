@@ -13,4 +13,11 @@ public Vehicle(String registrationNumber, int capacity, double baseFare) {
     this.baseFare = baseFare;
 }
 
+public final String getRegistrationNumber() {
+    return registrationNumber;
+}
+
+public final int getCapacity() {
+    return capacity;
+}
 }
