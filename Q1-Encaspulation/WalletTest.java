@@ -56,5 +56,13 @@ public static void main(String[] args) {
         System.out.println("Invalid phone number caught: "
                 + e.getMessage());
     }
+
+    System.out.println("\nFINAL WALLET DETAILS");
+    System.out.println(wallet1);
+    System.out.println(wallet2);
+
+    System.out.println("\nTRANSACTION COUNTS");
+    System.out.println("John: " + wallet1.getTransactionCount());
+    System.out.println("Mary: " + wallet2.getTransactionCount());
 }
 }
