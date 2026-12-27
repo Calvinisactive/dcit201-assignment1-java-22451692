@@ -28,5 +28,10 @@ public static void main(String[] args) {
     System.out.println(wallet1.transfer(300, "1234", wallet2));
 
 
+     System.out.println("\nWITHDRAWAL ABOVE BALANCE");
+    System.out.println(wallet1.withdraw(5000, "1234"));
+
+    System.out.println("\nCHANGE PIN");
+    System.out.println(wallet1.changePin("1234", "4321"));
 }
 }
