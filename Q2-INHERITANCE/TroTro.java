@@ -6,4 +6,10 @@ public TroTro(String registrationNumber, int capacity,
     super(registrationNumber, capacity, baseFare);
     this.route = route;
 }
+
+@Override
+public double calculateFare(double km) {
+    return baseFare + 0.80 * km;
+}
+
 }
