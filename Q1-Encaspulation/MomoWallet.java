@@ -78,4 +78,23 @@ receiver.deposit(amount);
 
 return true;
 }
+
+public boolean changePin(String oldPin, String newPin) {
+
+    if (!pin.equals(oldPin)) {
+        return false;
+    }
+
+    if (newPin == null || !newPin.matches("\\d{4}")) {
+        return false;
+    }
+
+    if (pin.equals(newPin)) {
+        return false;
+    }
+
+    pin = newPin;
+    return true;
+}
+
 }
