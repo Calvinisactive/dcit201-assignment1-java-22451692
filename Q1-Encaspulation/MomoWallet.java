@@ -97,4 +97,32 @@ public boolean changePin(String oldPin, String newPin) {
     return true;
 }
 
+public String getOwnerName() {
+    return ownerName;
 }
+
+public double getBalance() {
+    return balance;
+}
+
+public int getTransactionCount() {
+    return transactionCount;
+}
+
+public double getWithdrawnToday() {
+    return withdrawnToday;
+}
+
+public String getMaskedPhone() {
+return phoneNumber.substring(0, 3) + "****" +
+phoneNumber.substring(7);
+}
+
+
+@Override
+public String toString() {
+return ownerName + " (" + getMaskedPhone() +
+"): GHS " + String.format("%.2f", balance);
+}
+}
+
