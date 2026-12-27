@@ -12,12 +12,20 @@ public static void main(String[] args) {
     System.out.println(wallet1);
     System.out.println(wallet2);
 
-System.out.println("\nVALID DEPOSIT");
+    System.out.println("\nVALID DEPOSIT");
     System.out.println(wallet1.deposit(2000));
 
     System.out.println("\nINVALID DEPOSIT");
     System.out.println(wallet1.deposit(0));
 
+    System.out.println("\nSUCCESSFUL WITHDRAWAL");
+    System.out.println(wallet1.withdraw(500, "1234"));
+
+    System.out.println("\nWRONG PIN");
+    System.out.println(wallet1.withdraw(200, "9999"));
+
+    System.out.println("\nSUCCESSFUL TRANSFER");
+    System.out.println(wallet1.transfer(300, "1234", wallet2));
 
 
 }
