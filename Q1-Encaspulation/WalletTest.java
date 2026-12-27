@@ -33,5 +33,17 @@ public static void main(String[] args) {
 
     System.out.println("\nCHANGE PIN");
     System.out.println(wallet1.changePin("1234", "4321"));
+
+     System.out.println("\nDAILY LIMIT TEST");
+
+    MomoWallet limitWallet =
+            new MomoWallet("Peter", "0201234567", "1111");
+
+    limitWallet.deposit(6000);
+
+    System.out.println(limitWallet.withdraw(3000, "1111"));
+
+    System.out.println("Exceed daily limit:");
+    System.out.println(limitWallet.withdraw(2500, "1111"));
 }
 }
