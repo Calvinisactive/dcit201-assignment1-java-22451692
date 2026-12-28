@@ -1,8 +1,6 @@
 public class CommissionEmployee extends Employee {
 
-
-Java
-private double salesTotal;
+    private double salesTotal;
 private double commissionRate;
 
 public CommissionEmployee(String name, String staffID,

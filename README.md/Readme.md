@@ -88,6 +88,30 @@ Registration: GR-3456-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: true
 Fare for 20.0 km: GHS 120.00
 --------------------------------
 
+QUESTION 3 - POLYMORPHISM
+
+STAFF PAYROLL
+==============================
+Staff ID: ST001 | Name: Kwame Mensah | Role: Salaried | Pay: GHS 5000.00
+Kwame Mensah receives a monthly salary.
+--------------------------------
+Staff ID: ST002 | Name: Ama Boateng | Role: Hourly | Pay: GHS 4750.00
+Ama Boateng worked 180.0 hours.
+--------------------------------
+Staff ID: ST003 | Name: John Smith | Role: Commission | Pay: GHS 4000.00
+John Smith made sales worth GHS 20000.00.
+--------------------------------
+Staff ID: ST004 | Name: Akosua Owusu | Role: Intern | Pay: GHS 1200.00
+Akosua Owusu receives a fixed stipend.
+--------------------------------
+Total Payroll: GHS 14950.00
+
+BONUS CALCULATIONS
+==============================
+10% Bonus: GHS 500.00
+15% Bonus: GHS 750.00
+
+
 //ANSWERS TO THE README QUESTIONS
 QUESTION 1-ENCASPULATION.
 
