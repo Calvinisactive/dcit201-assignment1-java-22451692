@@ -141,5 +141,18 @@ overridden method is final
 
 The getRegistrationNumber() method in the Vehicle class is declared as final. This means child classes such as Taxi cannot override it. Java prevents this to ensure that the original method remains unchanged in all subclasses.
 
+QUESTION 3-POLYMORPHISM
+
+Compile-time Polymorphism
+
+Compile-time polymorphism is shown in the Payroll class through the two overloaded calculateBonus() methods. One calculates a 10% bonus, while the other calculates a bonus using a percentage provided.
+
+Run-time Polymorphism
+
+Run-time polymorphism is shown when the subclasses override the calculatePay() and getRole() methods from the Employee class. Each employee type has its own implementation.
+
+Why Each Employee Prints the Correct Role.
+
+Although the array is declared as Employee[], it stores different employee objects. Java checks the actual type of each object and calls its overridden getRole() method. This makes each employee display the correct role.
 
 //STATEMENTS ON WHETHER AI USED OR NOT AND HOW.
