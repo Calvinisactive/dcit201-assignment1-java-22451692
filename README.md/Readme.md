@@ -73,6 +73,20 @@ TRANSACTION COUNTS
 John: 3
 Mary: 1
 
+QUESTION 2 - INHERITANCE
+
+Registration: GR-1234-24 | Capacity: 15 | Route: Accra to Kasoa
+Fare for 20.0 km: GHS 26.00
+--------------------------------
+Registration: GR-5678-24 | Capacity: 4 | Air-conditioned: true
+Fare for 20.0 km: GHS 40.80
+--------------------------------
+Registration: GR-9012-24 | Capacity: 45 | Company: STC
+Fare for 20.0 km: GHS 60.00
+--------------------------------
+Registration: GR-3456-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: true
+Fare for 20.0 km: GHS 120.00
+--------------------------------
 
 //ANSWERS TO THE README QUESTIONS
 QUESTION 1-ENCASPULATION.
@@ -85,6 +99,23 @@ There is no getPin() because the PIN is private and should not be exposed to oth
 
 What could go wrong if balance were public?
 Anyone could change the balance directly without permission. This could lead to wrong balances and unauthorized transactions.
+
+QUESTION 2-INHERITANCE
+Vehicle
+            |
+  ---------------------
+  |         |         |
+TroTro     Taxi   IntercityBus
+                     |
+                   VipBus
+
+error: getRegistrationNumber() in Taxi cannot override
+getRegistrationNumber() in Vehicle
+overridden method is final
+
+
+
+The getRegistrationNumber() method in the Vehicle class is declared as final. This means child classes such as Taxi cannot override it. Java prevents this to ensure that the original method remains unchanged in all subclasses.
 
 
 //STATEMENTS ON WHETHER AI USED OR NOT AND HOW.
