@@ -1,7 +1,11 @@
+// NAME AND ID 
+
 CALVIN TETTEH QUARSHIE
 ID ; 22451692
 
 //LINK TO MY PUBLIC REPOSITORY
+
+https://github.com/Calvinisactive/dcit201-assignment1-java-22451692
 
 
 //HOW TO RUN EACH QUESTION
@@ -111,6 +115,24 @@ BONUS CALCULATIONS
 10% Bonus: GHS 500.00
 15% Bonus: GHS 750.00
 
+QUESTION 4 - ABSTRACTION
+
+STUDENT NOTIFICATION SERVICE
+================================
+SUCCESS: SMS to 0241234567 | Message: Your registration was successf...
+SUCCESS: SMS to 0241234567 | Message: This is a very long SMS messag...
+FAILED: Invalid recipient for SMS
+SUCCESS: Email to student@gmail.com | Message: Your examination timetable is ...
+FAILED: Invalid recipient for Email
+SUCCESS: Push Notification to tok_123456789 | Message: You have received a new notifi...
+--------------------------------
+Total Cost: GHS 0.10
+
+SCHEDULED NOTIFICATIONS
+================================
+SMS scheduled for 2026-12-30 10:00 AM
+SMS scheduled for 2026-12-30 10:00 AM
+Email scheduled for 2026-12-30 10:00 AM
 
 //ANSWERS TO THE README QUESTIONS
 QUESTION 1-ENCASPULATION.
@@ -155,4 +177,20 @@ Why Each Employee Prints the Correct Role.
 
 Although the array is declared as Employee[], it stores different employee objects. Java checks the actual type of each object and calls its overridden getRole() method. This makes each employee display the correct role.
 
+QUESTION 4 -ABSTRACTION
+
+1. Trying new Notification(...)
+Compiler error:   Notification is abstract; cannot be instantiated
+
+Explanation:
+The error occurs because an abstract class cannot be used to create objects directly. It must be inherited by another class.
+
+2. Why Notification is an Abstract Class and Schedulable is an Interface
+
+Notification is an abstract class because it contains common fields, a constructor and methods shared by all notification types.
+
+Schedulable is an interface because it defines the schedule() method for classes that can schedule notifications. SMS and email can be scheduled, but push notifications cannot.
+
 //STATEMENTS ON WHETHER AI USED OR NOT AND HOW.
+
+I used AI a little bit to assist me with this assignment. It helped me identify and correct some mistakes, understand certain concepts, and improve parts of my work. However, I completed and reviewed the assignment myself.
