@@ -1,4 +1,4 @@
-public public class Taxi extends Vehicle {
+public class Taxi extends Vehicle {
 
 
 private boolean airConditioned;
